@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-    baseURL: 'http://localhost:8085/api/v1' // Asegúrate de que el puerto de tu BFF sea este
+    baseURL: '/api/v1'
 });
 
 export const getDashboardData = async () => {
